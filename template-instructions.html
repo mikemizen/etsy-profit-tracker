@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etsy Profit Tracker - Professional Template</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #fff;
+        }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { 
+            font-size: 2.5rem; 
+            margin-bottom: 10px; 
+            background: linear-gradient(90deg, #34D399, #10B981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle { color: #9CA3AF; margin-bottom: 40px; font-size: 1.1rem; }
+        
+        .step {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .step h2 {
+            color: #34D399;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .step-number {
+            background: #34D399;
+            color: #1a1a2e;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        
+        .copy-block {
+            background: #0f0f1a;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 12px 0;
+            position: relative;
+            overflow-x: auto;
+        }
+        .copy-block code {
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 0.85rem;
+            color: #E5E7EB;
+            white-space: pre;
+            display: block;
+        }
+        
+        .copy-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #34D399;
+            color: #1a1a2e;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.8rem;
+            transition: all 0.2s;
+        }
+        .copy-btn:hover { background: #10B981; transform: scale(1.05); }
+        
+        .highlight {
+            background: rgba(52, 211, 153, 0.2);
+            padding: 2px 8px;
+            border-radius: 4px;
+            color: #34D399;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .feature {
+            background: rgba(52, 211, 153, 0.1);
+            border: 1px solid rgba(52, 211, 153, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .feature h3 { color: #34D399; font-size: 1rem; margin-bottom: 8px; }
+        .feature p { color: #9CA3AF; font-size: 0.9rem; }
+        
+        .note {
+            background: rgba(251, 191, 36, 0.1);
+            border-left: 3px solid #FBBF24;
+            padding: 12px 16px;
+            margin: 16px 0;
+            color: #FBBF24;
+            font-size: 0.9rem;
+        }
+        
+        .success {
+            background: rgba(52, 211, 153, 0.1);
+            border: 1px solid #34D399;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        .success h3 { color: #34D399; margin-bottom: 10px; }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .step { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧾 Etsy Profit Tracker</h1>
+        <p class="subtitle">Professional-grade template. Auto-calculates fees, COGS, and profit.</p>
+        
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>📊 Auto-Calculating</h3>
+                <p>Etsy fees, payment processing, and your costs — all automatic</p>
+            </div>
+            <div class="feature">
+                <h3>🔗 COGS Linked</h3>
+                <p>Product costs auto-populate from your product list</p>
+            </div>
+            <div class="feature">
+                <h3>📈 Dashboard</h3>
+                <p>Real-time profit metrics at a glance</p>
+            </div>
+            <div class="feature">
+                <h3>🎨 Professional</h3>
+                <p>Clean design ready to sell or use internally</p>
+            </div>
+        </div>
+        
+        <div class="step">
+            <h2><span class="step-number">1</span> Create Your Spreadsheet</h2>
+            <p>Go to <strong>sheets.google.com</strong> and create a new blank spreadsheet.</p>
+            <p>Rename "Sheet1" to: <span class="highlight">Sales</span></p>
+            <p>Click <strong>+</strong> to create 3 more tabs: <span class="highlight">Products</span>, <span class="highlight">Dashboard</span>, <span class="highlight">Settings</span></p>
+        </div>
+        
+        <div class="step">
+            <h2><span class="step-number">2</span> Sales Tab - Headers</h2>
+            <p>Click cell <strong>A1</strong> in the Sales tab and paste:</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Date	Order #	Item	Quantity	Sale Price	Shipping	Trans Fee	Pay Fee	Label Cost	Net Revenue	Material	Supply	Total COGS	PROFIT</code>
+            </div>
+        </div>
+        
+        <div class="step">
+            <h2><span class="step-number">3</span> Sales Tab - Formulas</h2>
+            <p>In <strong>Row 2</strong> of the Sales tab, add these formulas:</p>
+            
+            <p><strong>Cell G2</strong> (Transaction Fee):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=E2*0.065</code>
+            </div>
+            
+            <p><strong>Cell H2</strong> (Payment Fee):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=(E2*0.03)+0.25</code>
+            </div>
+            
+            <p><strong>Cell J2</strong> (Net Revenue):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=E2+F2-G2-H2-I2</code>
+            </div>
+            
+            <p><strong>Cell K2</strong> (Material - auto-lookup):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=VLOOKUP(C2,Products!$A$2:$B$100,2,FALSE)</code>
+            </div>
+            
+            <p><strong>Cell L2</strong> (Supply - auto-lookup):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=VLOOKUP(C2,Products!$A$2:$C$100,3,FALSE)</code>
+            </div>
+            
+            <p><strong>Cell M2</strong> (Total COGS):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=(K2+L2)*D2</code>
+            </div>
+            
+            <p><strong>Cell N2</strong> (PROFIT):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>=J2-M2</code>
+            </div>
+            
+            <div class="note">
+                <strong>After adding formulas:</strong> Click cell G2, look for the small blue square in the bottom-right corner, and drag down to fill all rows. Repeat for H2, J2, K2, L2, M2, N2.
+            </div>
+        </div>
+        
+        <div class="step">
+            <h2><span class="step-number">4</span> Products Tab</h2>
+            <p>In the <strong>Products</strong> tab, Row 1:</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Item Name	Material Cost	Supply Cost	Category</code>
+            </div>
+            
+            <p>Add your products in rows below (example):</p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Lavender Candle	4.00	1.00	Candles
+Oatmeal Soap	2.50	0.75	Soaps
+Leather Journal	12.00	2.00	Stationery
+Lip Balm	1.50	0.50	Lips</code>
+            </div>
+        </div>
+        
+        <div class="step">
+            <h2><span class="step-number">5</span> Dashboard Tab</h2>
+            <p>In the <strong>Dashboard</strong> tab, create this layout:</p>
+            
+            <p><strong>Cell A1:</strong> <code>METRICS</code> | <strong>Cell B1:</strong> <code>VALUE</code></p>
+            
+            <p><strong>Row 2:</strong></p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Total Revenue	=SUM(Sales!E2:E1000)+SUM(Sales!F2:F1000)</code>
+            </div>
+            
+            <p><strong>Row 3:</strong></p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Total Etsy Fees	=SUM(Sales!G2:G1000)+SUM(Sales!H2:H1000)+SUM(Sales!I2:I1000)</code>
+            </div>
+            
+            <p><strong>Row 4:</strong></p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Total COGS	=SUM(Sales!M2:M1000)</code>
+            </div>
+            
+            <p><strong>Row 5:</strong></p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>TOTAL PROFIT	=B2-B3-B4</code>
+            </div>
+            
+            <p><strong>Row 7:</strong></p>
+            <div class="copy-block">
+                <button class="copy-btn" onclick="copyToClipboard(this)">Copy</button>
+                <code>Profit Margin	=TEXT(B5/B2,"0.0%")</code>
+            </div>
+        </div>
+        
+        <div class="step">
+            <h2><span class="step-number">6</span> Make It Pretty</h2>
+            <p>Select Row 1 in each tab and:</p>
+            <ul style="margin-left: 20px; color: #9CA3AF; line-height: 1.8;">
+                <li>Click <strong>B</strong> to make text bold</li>
+                <li>Click the fill color icon → choose <strong>#1a1a1a</strong></li>
+                <li>Click text color → choose <strong>#FFFFFF</strong></li>
+                <li>Go to <strong>View → Freeze → 1 row</strong></li>
+            </ul>
+            
+            <p style="margin-top: 16px;">For the Dashboard TOTAL PROFIT row:</p>
+            <ul style="margin-left: 20px; color: #9CA3AF; line-height: 1.8;">
+                <li>Make text <strong>bold</strong></li>
+                <li>Fill color → <strong>#34D399</strong> (green)</li>
+            </ul>
+        </div>
+        
+        <div class="success">
+            <h3>✅ You're Done!</h3>
+            <p>Now just start typing sales in the Sales tab. When you type an item name that matches your Products list, the costs auto-fill and profit calculates automatically.</p>
+            <p style="margin-top: 12px; color: #9CA3AF;">This template is ready to sell on Gumroad ($19-24). Add a few example products and sales, then share or sell!</p>
+        </div>
+        
+        <p style="text-align: center; margin-top: 40px; color: #6B7280; font-size: 0.85rem;">
+            Created by Ron • Your AI Business Assistant
+        </p>
+    </div>
+    
+    <script>
+        function copyToClipboard(btn) {
+            const code = btn.nextElementSibling.textContent;
+            navigator.clipboard.writeText(code).then(() => {
+                const original = btn.textContent;
+                btn.textContent = '✓ Copied!';
+                btn.style.background = '#10B981';
+                setTimeout(() => {
+                    btn.textContent = original;
+                    btn.style.background = '#34D399';
+                }, 1500);
+            });
+        }
+    </script>
+</body>
+</html>
